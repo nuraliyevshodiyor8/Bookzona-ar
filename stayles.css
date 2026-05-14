@@ -165,13 +165,6 @@ header{
     color: #222;
 }
 
-/* section qism */
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
-}
 
 .hero{
     padding: 80px 50px;
@@ -255,6 +248,94 @@ header{
 }
 
 /* section qism */
+/* Asosiy fon va ranglar */
+.premium-section {
+    background: radial-gradient(circle at top, #2c1a0a 0%, #000000 100%);
+    color: #fff;
+    padding: 60px 20px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.crown-icon {
+    font-size: 40px;
+    background: linear-gradient(to bottom, #ff9d00, #ff5e00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+}
+
+/* 6 talik setka (Grid) */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 ta ustun */
+    gap: 40px;
+    margin: 50px 0;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    margin: 15px 0 10px;
+}
+
+.feature-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.icon-box {
+    font-size: 24px;
+    background-color: rgba(255, 123, 0, 0.1);
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+/* Jadval (Table) stili */
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 50px;
+    text-align: left;
+}
+
+.comparison-table th, .comparison-table td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #333;
+}
+
+.comparison-table th {
+    color: #fff;
+    font-size: 16px;
+}
+
+.orange-text {
+    color: #ff9d00;
+}
+
+.check-bg {
+    background-color: #ff7b00;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* Telefonlar uchun (Mobile) */
+@media (max-width: 768px) {
+    .features-grid {
+        grid-template-columns: 1fr; /* Hammasi ustma-ust tushadi */
+    }
+}
+
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -296,14 +377,12 @@ header{
     color: #000;
 }
 
-/* Kitoblar Gridi */
 .books-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     gap: 25px;
 }
 
-/* Kitob Kartochkasi */
 .book-card {
     background: transparent;
     transition: transform 0.3s ease;
@@ -346,7 +425,6 @@ header{
     margin-bottom: 10px;
 }
 
-/* Statistika qismi */
 .book-stats {
     display: flex;
     justify-content: space-between;
@@ -360,7 +438,7 @@ header{
 .icons {
     display: flex;
     gap: 8px;
-    color: #3b82f6; /* Moviy rang iconlar uchun */
+    color: #3b82f6; 
     font-size: 13px;
 }
 
@@ -373,7 +451,7 @@ header{
 }
 
 .rating i {
-    color: #f59e0b; /* Yulduzcha uchun oltin rang */
+    color: #f59e0b; 
 }
 .book-section2{
     font-size: 28px;
@@ -493,6 +571,9 @@ header{
 .footer-nav a:hover {
     color: #f39c12;
 }
+.section-header__section-premium-2{
+    text-align: center;
+}
 
 /* Footer Bottom */
 .footer-bottom {
@@ -547,36 +628,276 @@ header{
     margin-top: 20px;
 }
 
-/* Responsive (Mobil uchun moslashuv) */
-@media (max-width: 768px) {
-    .app-download-section {
-        flex-direction: column;
-        text-align: center;
-    }
-    
-    .phone-mockups {
-        margin-top: 40px;
-        justify-content: center;
-    }
+.book-card1 {
+    background: transparent;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
 
-    .footer-main {
-        flex-direction: column;
-        gap: 20px;
-    }
+.books-grid{
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
 
-    .footer-nav a {
-        margin: 0 10px;
-    }
+.premium-foydalari{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
 
-    .footer-bottom {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
+.premium-feature{
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 250px;
+    border: 1px solid #000000;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+}
+.premium-feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.marquee-container {
+    width: 200px;
+    height: 200px;
+    background: red;
+    animation: aylanish 3s linear infinite;
+    overflow: hidden;
+    width: 100%;
+    padding: 30px 0;
+    /* Fon rangi rasmga o'xshab ochiq kulrang bo'lishi mumkin */
+    background-color: #fcfcfc;
+    animation-play-state: paused;
+}
+
+.marquee-content {
+    animation-play-state: paused;
+    display: flex;
+    gap: 30px; /* Kartalar orasidagi masofa */
+    width: max-content;
+    /* 10s - bu umumiy aylanish tezligi. Qancha kichik bo'lsa, shuncha tez yuradi */
+    animation: scroll-left 10s linear infinite;
+}
+
+/* Animatsiya to'xtovsiz ishlashi uchun */
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0);
     }
-    
-    .copyright {
-        text-align: center;
+    100% {
+        /* Yarimiga yetganda (ikkinchi guruh boshlanganda) qaytib qoladi */
+        transform: translateX(-50%);
     }
 }
 
+.artist-card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 15px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    min-width: 300px;
+}
 
+.artist-icon {
+    width: 55px;
+    height: 55px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    font-size: 22px;
+}
+
+.artist-info h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.artist-info p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #666;
+}
+.authors-section {
+    background-color: #f8f9fa; /* Fon rangi oqishroq */
+    padding: 60px 0;
+    overflow: hidden;
+    text-align: center;
+}
+
+.authors-title {
+    font-size: 2rem;
+    font-family: sans-serif;
+    margin-bottom: 40px;
+    color: #1a1a1a;
+}
+
+/* Slider konteyneri */
+.authors-slider {
+    width: 100%;
+    position: relative;
+    display: flex;
+}
+
+/* Harakatlanuvchi qator */
+.authors-track {
+    display: flex;
+    gap: 20px;
+    width: max-content; /* Ichidagi elementlar sig'adigan kenglik */
+    animation: scrollSlide 20s linear infinite; /* 20 sekundda bir aylanadi */
+}
+
+/* Kartochka stili */
+.author-card {
+    background: #fff;
+    width: 300px;
+    height: 100px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    flex-shrink: 0;
+}
+
+.author-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.author-info {
+    margin-left: 15px;
+    text-align: left;
+}
+
+.author-info h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.author-info span {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* O'ngdan chapga animatsiya */
+@keyframes scrollSlide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Kartochkalar soniga qarab (yarmi qadar suriladi) */
+        transform: translateX(calc(-50% - 10px)); 
+    }
+}
+
+/* Kursorni ustiga olib borganda to'xtatish */
+.authors-slider:hover .authors-track {
+    animation-play-state: paused;
+}
+.dubbing-section {
+    background-color: #fcfcfc;
+    padding: 50px 0;
+    overflow: hidden; /* Chetdan chiqqan kartochkalarni yashiradi */
+}
+
+.dubbing-title {
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #002d4b;
+}
+
+.dubbing-slider {
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+/* Harakatlanuvchi tasma */
+.dubbing-track {
+    display: flex;
+    gap: 25px;
+    width: max-content;
+    animation: dubbingScroll 25s linear infinite; /* 25 sekundda bir to'liq aylanadi */
+}
+
+/* Artist kartochkasi */
+.dubbing-card {
+    background: #ffffff;
+    min-width: 280px;
+    height: 90px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border: 1px solid #f0f0f0;
+    flex-shrink: 0;
+}
+
+.dubbing-icon {
+    width: 55px;
+    height: 55px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.dubbing-icon img {
+    width: 30px;
+    opacity: 0.6;
+}
+
+.dubbing-info h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.dubbing-info span {
+    font-size: 13px;
+    color: #888;
+    display: block;
+    margin-top: 4px;
+}
+
+/* O'NGDAN CHAPGA ANIMATSIYA */
+@keyframes dubbingScroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Tasmaning yarmi o'tgandan keyin boshiga sakraydi (foydalanuvchi sezmaydi) */
+        transform: translateX(calc(-50% - 12.5px)); 
+    }
+}
+
+/* Sichqoncha ustiga kelganda to'xtash */
+.dubbing-slider:hover .dubbing-track {
+    animation-play-state: paused;
+}
